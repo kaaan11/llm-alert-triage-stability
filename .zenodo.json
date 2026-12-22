@@ -1,0 +1,30 @@
+{
+  "title": "Does a model update change which alerts get auto-closed? Data and analysis",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Gökçek, Kaan",
+      "affiliation": "Çukurova University"
+    }
+  ],
+  "description": "<p>Some security teams let a language model close alerts when it says \"not an attack\" with high confidence. This study keeps the alerts, the prompt, the provider and the rule (confidence 90 or higher) fixed and changes only the model version. The older version auto-closed 52 of 104 attack-related events, the newer version 4. Most of the gap comes from the confidence the model reports, and most of it sits in routine-looking records tied to the attacker's session.</p><p>The record contains 366 labelled alerts, 26,460 model answers and a script that recomputes every number. It uses one synthetic dataset, eight scenarios and one prompt. It does not show that the newer version is safer. Not peer reviewed.</p><p>The alerts are a selection from the AIT Alert Data Set (CC BY 4.0). The code is under the MIT licence. AI agents did much of the work under the author's direction, see the README.</p>",
+  "keywords": [
+    "alert triage",
+    "security operations center",
+    "large language models",
+    "model version drift",
+    "confidence threshold",
+    "intrusion detection"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8263181",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}

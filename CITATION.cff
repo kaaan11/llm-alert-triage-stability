@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this data or code, please cite it as below.
+type: dataset
+title: "Does a model update change which alerts get auto-closed? Data and analysis"
+authors:
+  - family-names: Gökçek
+    given-names: Kaan
+    affiliation: Çukurova University
+version: 1.0.0
+date-released: 2026-12-22
+license: [CC-BY-4.0, MIT]
+repository-code: "https://github.com/kaaan11/llm-alert-triage-stability"
