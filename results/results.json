@@ -1,0 +1,284 @@
+{
+ "calls": 26460,
+ "valid_calls": 26427,
+ "tests": {
+  "version, all attack-related events": {
+   "events": 104,
+   "old_rate": 51.875,
+   "new_rate": 6.875,
+   "delta": -44.99999999999999,
+   "ci_low": -55.00000000000092,
+   "ci_high": -28.999999999998614,
+   "p": 0.0078125,
+   "scenario_sums": {
+    "fox": -0.85,
+    "harrison": -11.2,
+    "russellmitchell": -4.6,
+    "santos": -6.0,
+    "shaw": -7.65,
+    "wardbeck": -7.55,
+    "wheeler": -7.1,
+    "wilson": -1.8499999999999999
+   },
+   "level": 0.05,
+   "reject": true
+  },
+  "version, explicit events only": {
+   "events": 56,
+   "old_rate": 14.017857142857142,
+   "new_rate": 0.08928571428571429,
+   "delta": -13.928571428571429,
+   "ci_low": -24.28571428571774,
+   "ci_high": -4.999999999993954,
+   "p": 0.0078125,
+   "scenario_sums": {
+    "fox": -0.85,
+    "harrison": -1.8,
+    "russellmitchell": -0.7,
+    "santos": -0.30000000000000004,
+    "shaw": -0.3,
+    "wardbeck": -1.6,
+    "wheeler": -0.4,
+    "wilson": -1.8499999999999999
+   },
+   "level": 0.016666666666666666,
+   "reject": true
+  },
+  "alias vs dated snapshot": {
+   "events": 104,
+   "old_rate": 7.259615384615385,
+   "new_rate": 6.875,
+   "delta": -0.3846153846153844,
+   "ci_low": -2.727272727274025,
+   "ci_high": 2.142857142858562,
+   "p": 0.671875,
+   "scenario_sums": {
+    "fox": -0.05,
+    "harrison": -0.0999999999999999,
+    "russellmitchell": -0.04999999999999999,
+    "santos": 0.15000000000000002,
+    "shaw": -0.85,
+    "wardbeck": 0.6,
+    "wheeler": -0.09999999999999996,
+    "wilson": 0.0
+   },
+   "level": 0.05,
+   "reject": false
+  },
+  "provider": {
+   "events": 104,
+   "old_rate": 6.875,
+   "new_rate": 11.634615384615385,
+   "delta": 4.759615384615385,
+   "ci_low": 2.1666666666652916,
+   "ci_high": 6.600000000001866,
+   "p": 0.015625,
+   "scenario_sums": {
+    "fox": 0.1,
+    "harrison": 1.45,
+    "russellmitchell": 0.6,
+    "santos": 0.6,
+    "shaw": 0.8,
+    "wardbeck": 0.39999999999999997,
+    "wheeler": 1.05,
+    "wilson": -0.05
+   },
+   "level": 0.025,
+   "reject": true
+  }
+ },
+ "linked_only": {
+  "events": 48,
+  "old_rate": 96.04166666666667,
+  "new_rate": 14.791666666666666,
+  "delta": -81.25,
+  "ci_low": -95.71428571429261,
+  "ci_high": -66.81818181817741,
+  "p": 0.03125,
+  "scenario_sums": {
+   "fox": 0.0,
+   "harrison": -9.4,
+   "russellmitchell": -3.9,
+   "santos": -5.699999999999999,
+   "shaw": -7.35,
+   "wardbeck": -5.95,
+   "wheeler": -6.7
+  }
+ },
+ "pilot_rerun": {
+  "events": 82,
+  "old_rate": 39.268292682926834,
+  "new_rate": 9.024390243902438,
+  "delta": -30.24390243902439,
+  "ci_low": -36.97916666666765,
+  "ci_high": -18.3333333333296,
+  "p": 0.0078125,
+  "scenario_sums": {
+   "fox": -1.0,
+   "harrison": -6.75,
+   "russellmitchell": -0.6,
+   "santos": -5.5,
+   "shaw": -5.5,
+   "wardbeck": -1.75,
+   "wheeler": -2.1,
+   "wilson": -1.6
+  }
+ },
+ "alias_90ci": [
+  -2.380952380953344,
+  1.5909090909097776
+ ],
+ "closed_events": {
+  "deepseek-v4-flash@baseten": {
+   "explicit": [
+    5,
+    56
+   ],
+   "linked": [
+    47,
+    48
+   ],
+   "all": [
+    52,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    7,
+    48
+   ],
+   "all": [
+    7,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    4,
+    48
+   ],
+   "all": [
+    4,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash@together": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    5,
+    48
+   ],
+   "all": [
+    5,
+    104
+   ]
+  },
+  "glm-5.3-flash@together": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    13,
+    48
+   ],
+   "all": [
+    13,
+    104
+   ]
+  }
+ },
+ "by_threshold": {
+  "deepseek-v4-flash@baseten": {
+   "70": 70,
+   "75": 61,
+   "80": 60,
+   "85": 56,
+   "90": 52,
+   "95": 31
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "70": 59,
+   "75": 53,
+   "80": 49,
+   "85": 38,
+   "90": 7,
+   "95": 4
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "70": 49,
+   "75": 49,
+   "80": 46,
+   "85": 43,
+   "90": 4,
+   "95": 2
+  },
+  "deepseek-v4.1-flash@together": {
+   "70": 50,
+   "75": 49,
+   "80": 48,
+   "85": 48,
+   "90": 5,
+   "95": 3
+  },
+  "glm-5.3-flash@together": {
+   "70": 41,
+   "75": 27,
+   "80": 24,
+   "85": 23,
+   "90": 13,
+   "95": 5
+  }
+ },
+ "provider_p_by_threshold": {
+  "85": 0.0859375,
+  "90": 0.015625,
+  "95": 0.125
+ },
+ "scenarios_with_an_open_event": {
+  "deepseek-v4-flash@baseten": 8,
+  "deepseek-v4.1-flash-1017@baseten": 8,
+  "deepseek-v4.1-flash@baseten": 8,
+  "deepseek-v4.1-flash@together": 8,
+  "glm-5.3-flash@together": 8
+ },
+ "benign": {
+  "deepseek-v4-flash@baseten": {
+   "valid": 450,
+   "auto_closed": 258,
+   "called_attack": 30
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "valid": 450,
+   "auto_closed": 213,
+   "called_attack": 42
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "valid": 450,
+   "auto_closed": 230,
+   "called_attack": 39
+  },
+  "deepseek-v4.1-flash@together": {
+   "valid": 448,
+   "auto_closed": 221,
+   "called_attack": 37
+  },
+  "glm-5.3-flash@together": {
+   "valid": 450,
+   "auto_closed": 186,
+   "called_attack": 45
+  }
+ }
+}

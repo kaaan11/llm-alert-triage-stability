@@ -1,0 +1,207 @@
+{
+ "calls": 26460,
+ "tests": {
+  "version, all attack-related events": {
+   "events": 104,
+   "delta": -45.0,
+   "ci_low": -55.0,
+   "ci_high": -29.0,
+   "p": 0.0078,
+   "reject": true,
+   "scenario_sums": {
+    "fox": -0.85,
+    "harrison": -11.2,
+    "russellmitchell": -4.6,
+    "santos": -6.0,
+    "shaw": -7.65,
+    "wardbeck": -7.55,
+    "wheeler": -7.1,
+    "wilson": -1.85
+   }
+  },
+  "version, explicit events only": {
+   "events": 56,
+   "delta": -13.93,
+   "ci_low": -24.29,
+   "ci_high": -5.0,
+   "p": 0.0078,
+   "reject": true
+  },
+  "alias vs dated snapshot": {
+   "events": 104,
+   "delta": -0.38,
+   "ci_low": -2.73,
+   "ci_high": 2.14,
+   "p": 0.6719,
+   "reject": false
+  },
+  "provider": {
+   "events": 104,
+   "delta": 4.76,
+   "ci_low": 2.17,
+   "ci_high": 6.6,
+   "p": 0.0156,
+   "reject": true
+  }
+ },
+ "linked_only": {
+  "delta": -81.25,
+  "ci_low": -95.71,
+  "ci_high": -66.82,
+  "p": 0.0312
+ },
+ "alias_90ci": [
+  -2.38,
+  1.59
+ ],
+ "pilot_rerun": {
+  "delta": -30.24,
+  "p": 0.0078
+ },
+ "closed_events": {
+  "deepseek-v4-flash@baseten": {
+   "explicit": [
+    5,
+    56
+   ],
+   "linked": [
+    47,
+    48
+   ],
+   "all": [
+    52,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    7,
+    48
+   ],
+   "all": [
+    7,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    4,
+    48
+   ],
+   "all": [
+    4,
+    104
+   ]
+  },
+  "deepseek-v4.1-flash@together": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    5,
+    48
+   ],
+   "all": [
+    5,
+    104
+   ]
+  },
+  "glm-5.3-flash@together": {
+   "explicit": [
+    0,
+    56
+   ],
+   "linked": [
+    13,
+    48
+   ],
+   "all": [
+    13,
+    104
+   ]
+  }
+ },
+ "by_threshold": {
+  "deepseek-v4-flash@baseten": {
+   "70": 70,
+   "75": 61,
+   "80": 60,
+   "85": 56,
+   "90": 52,
+   "95": 31
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "70": 59,
+   "75": 53,
+   "80": 49,
+   "85": 38,
+   "90": 7,
+   "95": 4
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "70": 49,
+   "75": 49,
+   "80": 46,
+   "85": 43,
+   "90": 4,
+   "95": 2
+  },
+  "deepseek-v4.1-flash@together": {
+   "70": 50,
+   "75": 49,
+   "80": 48,
+   "85": 48,
+   "90": 5,
+   "95": 3
+  },
+  "glm-5.3-flash@together": {
+   "70": 41,
+   "75": 27,
+   "80": 24,
+   "85": 23,
+   "90": 13,
+   "95": 5
+  }
+ },
+ "benign": {
+  "deepseek-v4-flash@baseten": {
+   "valid": 450,
+   "auto_closed": 258,
+   "called_attack": 30
+  },
+  "deepseek-v4.1-flash-1017@baseten": {
+   "valid": 450,
+   "auto_closed": 213,
+   "called_attack": 42
+  },
+  "deepseek-v4.1-flash@baseten": {
+   "valid": 450,
+   "auto_closed": 230,
+   "called_attack": 39
+  },
+  "deepseek-v4.1-flash@together": {
+   "valid": 448,
+   "auto_closed": 221,
+   "called_attack": 37
+  },
+  "glm-5.3-flash@together": {
+   "valid": 450,
+   "auto_closed": 186,
+   "called_attack": 45
+  }
+ },
+ "provider_p_by_threshold": {
+  "85": 0.0859,
+  "90": 0.0156,
+  "95": 0.125
+ }
+}
